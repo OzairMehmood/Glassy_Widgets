@@ -1,15 +1,28 @@
+# Gradle / build outputs
+.gradle/
+build/
+.kotlin/
+
+# Local, machine-specific configuration (never commit)
+local.properties
+*.keystore
+*.jks
+secrets.properties
+
+# IDE
 *.iml
-.gradle
-/local.properties
 /.idea/caches
 /.idea/libraries
 /.idea/modules.xml
 /.idea/workspace.xml
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
+
+# OS
 .DS_Store
-/build
+Thumbs.db
+
+# Android
 /captures
 .externalNativeBuild
 .cxx
-local.properties

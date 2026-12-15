@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
-    <style name="Theme.Glassy_Widgets_Muhammad_Faizyaab" parent="android:Theme.Material.Light.NoActionBar" />
+    <!-- Window theme shown before Compose draws. Matches GlassyTheme light background
+         (Pearl White) to avoid a colour flash at launch. -->
+    <style name="Theme.Glassy" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/glassy_window_background</item>
+    </style>
 </resources>

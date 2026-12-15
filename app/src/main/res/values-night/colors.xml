@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Obsidian Black; mirrors GlassyPalette for the pre-Compose window only. -->
+    <color name="glassy_window_background">#FF0B0D17</color>
+</resources>

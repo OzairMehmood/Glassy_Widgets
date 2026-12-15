@@ -22,6 +22,8 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Glassy_Widgets_Muhammad_Faizyaab"
+rootProject.name = "GlassyWidgets"
+
+// Single-module app: all layers live as packages under com.glassy.widgets
+// inside :app (decision ADR-015, docs/PROJECT_STRUCTURE.md).
 include(":app")
- 

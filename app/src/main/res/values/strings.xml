@@ -1,3 +1,7 @@
 <resources>
-    <string name="app_name">Glassy_Widgets_Muhammad_Faizyaab</string>
+    <string name="app_name">Glassy Widgets</string>
+
+    <!-- feature/home — temporary smoke-test screen (audit.md AUD-012) -->
+    <string name="feature_home_smoke_title">Glassy Widgets</string>
+    <string name="feature_home_smoke_subtitle">Architecture foundation ready.</string>
 </resources>
