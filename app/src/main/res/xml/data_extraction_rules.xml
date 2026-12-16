@@ -1,19 +1,14 @@
-<?xml version="1.0" encoding="utf-8"?><!--
-   Sample data extraction rules file; uncomment and customize as necessary.
-   See https://developer.android.com/about/versions/12/backup-restore#xml-changes
-   for details.
--->
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+. Widget bindings are launcher ids that mean nothing on another installation.
+     Designs can hold weather coordinates, notes and references to personal photos, so they stay off cloud backup;
+     the in-app Backup screen is the explicit way to keep them. A direct device-to-device transfer still carries them.
+     Favourites and preferences are backed up. The weather cache lives in no_backup. -->
 <data-extraction-rules>
     <cloud-backup>
-        <!-- TODO: Use <include> and <exclude> to control what is backed up.
-        <include .../>
-        <exclude .../>
-        -->
+        <exclude domain="file" path="glassy_designs/" />
+        <exclude domain="file" path="photos/" />
     </cloud-backup>
-    <!--
     <device-transfer>
-        <include .../>
-        <exclude .../>
+        <exclude domain="file" path="glassy_designs/bindings.properties" />
     </device-transfer>
-    -->
 </data-extraction-rules>

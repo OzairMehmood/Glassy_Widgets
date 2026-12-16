@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="details_title">Widget details</string>
+    <string name="details_not_found">This template could not be found.</string>
+    <string name="details_not_found_back">Go back</string>
+    <string name="details_failed">Couldn\'t save your configuration. Please try again.</string>
+    <string name="details_meta">%1$s · %2$s Glass Collection</string>
+    <string name="details_preview_cd">Preview of %1$s, %2$s</string>
+    <string name="details_preview_live">Uses this device\'s own data</string>
+    <string name="details_preview_sample">Sample preview · illustrative data</string>
+    <string name="details_simulate">Try on home screen</string>
+    <string name="details_unavailable_renderer">This widget can\'t be added yet. Its preview is an illustrative sample, and you can still save it to your favourites.</string>
+
+    <string name="details_sizes">Choose widget size</string>
+    <string name="details_sizes_note">Exact dimensions depend on your launcher.</string>
+    <string name="details_size_only">Available size: %1$s</string>
+    <string name="details_size_cd">%1$s cells</string>
+
+    <string name="details_features">Designed for you</string>
+    <string name="details_tint">Make it your colour</string>
+    <string name="details_tint_reset">Reset to template</string>
+    <string name="details_tint_aurora_blue">Aurora Blue</string>
+    <string name="details_tint_ice_mint">Ice Mint</string>
+    <string name="details_tint_soft_lavender">Soft Lavender</string>
+    <string name="details_tint_rose">Rose</string>
+    <string name="details_tint_champagne">Champagne</string>
+    <string name="details_tint_pearl_white">Pearl White</string>
+    <string name="details_related">You might also like</string>
+
+    <string name="details_customize">Customize widget</string>
+    <string name="details_add">Add to home screen</string>
+
+    <string name="details_desc_clock_aurora">A beautifully minimal clock with luminous crystal edges, soft reflections and your own personal touch.</string>
+    <string name="details_desc_clock_midnight">A dark analog dial with slim hands and fine markers, made for late evenings.</string>
+    <string name="details_desc_battery_mint">A calm battery ring in smoked glass with a fresh mint progress colour.</string>
+    <string name="details_desc_calendar_frost">A frosted calendar that keeps today\'s date clear and your month in view.</string>
+    <string name="details_desc_weather_crystal">Clear conditions in a glass card. Choose a city to see its real forecast.</string>
+    <string name="details_desc_music_lavender">A lavender glass player card for your music.</string>
+    <string name="details_desc_generic">A %1$s widget with a %2$s glass finish.</string>
+
+    <string name="details_feat_digital_1">Live system time</string>
+    <string name="details_feat_digital_2">Customizable typography</string>
+    <string name="details_feat_digital_3">Multiple glass styles</string>
+    <string name="details_feat_digital_4">Battery-friendly updates</string>
+    <string name="details_feat_analog_1">Live system time</string>
+    <string name="details_feat_analog_2">Four dial presets</string>
+    <string name="details_feat_analog_3">Hand and pin colours</string>
+    <string name="details_feat_analog_4">Marker styles</string>
+    <string name="details_feat_battery_1">Real battery percentage</string>
+    <string name="details_feat_battery_2">Charging indicator</string>
+    <string name="details_feat_battery_3">Custom progress styles</string>
+    <string name="details_feat_battery_4">Custom colours</string>
+    <string name="details_feat_calendar_1">Current device date</string>
+    <string name="details_feat_calendar_2">Multiple calendar layouts</string>
+    <string name="details_feat_calendar_3">Custom highlight colours</string>
+    <string name="details_feat_calendar_4">Locale-aware calendar</string>
+</resources>

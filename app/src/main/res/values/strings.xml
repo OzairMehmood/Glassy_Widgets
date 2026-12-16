@@ -1,7 +1,130 @@
 <resources>
-    <string name="app_name">Glassy Widgets</string>
+    <string name="app_name">Glassy Widgets: Widget &amp; Icons</string>
+
+    <!-- feature/splash -->
+    <string name="brand_wordmark" translatable="false">Glassy Widgets</string>
+    <string name="brand_subtitle" translatable="false">Widget &amp; Icons</string>
+    <string name="splash_tagline">Your screen. Your style.</string>
 
     <!-- feature/home — temporary smoke-test screen (audit.md AUD-012) -->
-    <string name="feature_home_smoke_title">Glassy Widgets</string>
-    <string name="feature_home_smoke_subtitle">Architecture foundation ready.</string>
+
+    <!-- feature/onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_discover_eyebrow">DISCOVER</string>
+    <string name="onboarding_discover_heading">Beautiful at\nevery glance.</string>
+    <string name="onboarding_discover_description">Discover stunning glass widgets that bring beauty and useful information to your home screen.</string>
+    <string name="onboarding_customize_eyebrow">CUSTOMIZE</string>
+    <string name="onboarding_customize_heading">Make it\nunmistakably yours.</string>
+    <string name="onboarding_customize_description">Play with colours, glass materials and beautiful details to create a style that\'s uniquely yours.</string>
+    <string name="onboarding_transform_eyebrow">ADD TO HOME</string>
+    <string name="onboarding_transform_heading">Beautiful widgets.\nRight on your home screen.</string>
+    <string name="onboarding_transform_description">Add your favourite glass widgets and enjoy a more personal, beautiful and useful home screen.</string>
+    <string name="onboarding_page_indicator">Page %1$d of %2$d</string>
+    <!-- Illustrative artwork values: not live data -->
+    <string name="art_clock_time" translatable="false">10:24</string>
+    <string name="art_date">Tuesday, March 4</string>
+    <string name="art_date_short">Tue, Mar 4</string>
+    <string name="art_weather_temp" translatable="false">26°</string>
+    <string name="art_weather_condition">Partly cloudy</string>
+    <string name="art_battery_value" translatable="false">84%</string>
+    <string name="art_battery_label">Battery</string>
+    <string name="art_glass_studio">Glass Studio</string>
+    <string name="art_opacity">Opacity</string>
+    <string name="art_swatch_aurora_blue">Aurora Blue</string>
+    <string name="art_swatch_ice_mint">Ice Mint</string>
+    <string name="art_swatch_soft_lavender">Soft Lavender</string>
+    <string name="art_swatch_soft_rose">Soft Rose</string>
+    <string name="art_opacity_slider">Preview opacity</string>
+    <!-- Home dashboard (Screen 05) -->
+    <string name="home_settings_cd">Settings</string>
+    <string name="home_welcome_title">Make it yours.</string>
+    <string name="home_welcome_subtitle">Beautiful widgets. Endless possibilities.</string>
+    <string name="home_search_hint">Find your perfect widget</string>
+    <string name="home_browse_all_cd">Browse all widgets</string>
+    <string name="home_clear_filters_cd">Clear search and filters</string>
+    <string name="home_featured_eyebrow">FEATURED COLLECTION</string>
+    <string name="home_featured_title">Liquid Glass</string>
+    <string name="home_featured_description">A little magic for every glance.</string>
+    <string name="home_featured_cta">Explore collection</string>
+    <string name="home_categories">Categories</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_view_all">View all</string>
+    <string name="home_popular">Popular right now</string>
+    <string name="home_styles">Explore glass styles</string>
+    <string name="home_results">Results</string>
+    <plurals name="home_results_count">
+        <item quantity="one">%1$d widget</item>
+        <item quantity="other">%1$d widgets</item>
+    </plurals>
+    <string name="home_empty_title">No widgets found</string>
+    <string name="home_empty_message">Try a different search, category or glass style.</string>
+    <string name="home_empty_clear">Clear filters</string>
+    <string name="home_template_meta">%1$s · %2$d × %3$d</string>
+    <string name="home_favourite_add">Add %1$s to favourites</string>
+    <string name="home_favourite_remove">Remove %1$s from favourites</string>
+    <string name="home_card_cd">%1$s, %2$s</string>
+    <string name="home_category_clock">Clock</string>
+    <string name="home_category_weather">Weather</string>
+    <string name="home_category_battery">Battery</string>
+    <string name="home_category_calendar">Calendar</string>
+    <string name="home_category_music">Music</string>
+    <string name="home_category_photo">Photo</string>
+    <string name="home_category_notes">Notes</string>
+    <string name="home_category_more">More</string>
+    <string name="home_material_liquid">Liquid</string>
+    <string name="home_material_frosted">Frosted</string>
+    <string name="home_material_smoked">Smoked</string>
+    <string name="home_material_crystal">Crystal</string>
+    <string name="home_material_holographic">Holographic</string>
+    <string name="home_material_luxury">Luxury</string>
+    <string name="home_material_neon">Neon</string>
+    <string name="home_create_title">Your imagination.\nYour widget.</string>
+    <string name="home_create_description">Create a glass widget that\'s completely yours.</string>
+    <string name="home_create_cta">Start creating</string>
+    <string name="home_nav_home">Home</string>
+    <string name="home_nav_explore">Explore</string>
+    <string name="home_nav_create">Create</string>
+    <string name="home_nav_saved">Saved</string>
+    <string name="home_nav_studio">Studio</string>
+    <string name="home_notice">%1$s is coming soon.</string>
+    <!-- Explore (Screen 06) -->
+    <string name="explore_eyebrow">THE WIDGET COLLECTION</string>
+    <string name="explore_title">Explore widgets</string>
+    <string name="explore_subtitle">Find something beautiful for your screen.</string>
+    <string name="explore_search_hint">Search widgets...</string>
+    <string name="explore_search_cd">Search widgets</string>
+    <string name="explore_clear_search_cd">Clear search</string>
+    <string name="explore_filter_cd">Filter widgets</string>
+    <string name="explore_filter_active_cd">Filter widgets, %1$d active</string>
+    <string name="explore_category_all">All</string>
+    <string name="explore_sort_label">Sort: %1$s</string>
+    <string name="explore_sort_recommended">Recommended</string>
+    <string name="explore_sort_name_asc">Name: A\u2013Z</string>
+    <string name="explore_sort_name_desc">Name: Z\u2013A</string>
+    <string name="explore_remove_filter_cd">Remove %1$s filter</string>
+    <string name="explore_clear_all">Clear all</string>
+    <string name="explore_empty_message">Try a different search or adjust your filters.</string>
+    <string name="explore_sheet_title">Filter widgets</string>
+    <string name="explore_sheet_subtitle">Find the perfect fit for your screen.</string>
+    <string name="explore_group_material">Glass material</string>
+    <string name="explore_group_size">Widget size</string>
+    <string name="explore_reset">Reset filters</string>
+    <plurals name="explore_show_count">
+        <item quantity="one">Show %1$d widget</item>
+        <item quantity="other">Show %1$d widgets</item>
+    </plurals>
+    <string name="explore_card_cd">%1$s, %2$s, %3$s</string>
+    <string name="widget_clock_name">Glass Digital Clock</string>
+    <string name="widget_clock_description">A glass digital clock styled in the Glassy Widgets app.</string>
+    <string name="ad_label">Ad</string>
+    <string name="ad_loading">Loading ad…</string>
+    <string name="ad_tag" translatable="false">AD</string>
+    <string name="ad_tag_cd">Premium, watch an ad to unlock</string>
+    <string name="ad_unlock_title">Unlock %1$s glass</string>
+    <string name="ad_unlock_failed">The ad is not available right now. Check your internet and try again.</string>
+    <string name="ad_unlock_body">This is a premium style. Watch one short ad and it is yours until you close the app.</string>
+    <string name="ad_unlock_watch">Watch ad to unlock</string>
+    <string name="ad_unlock_cancel">Not now</string>
 </resources>

@@ -6,10 +6,10 @@
 
 ## 1. Overview
 
-Glassy is a native Android, single-activity Jetpack Compose application built with **Clean Architecture layers organised as packages inside one Gradle module** (`:app`, package `com.glassy.widgets` — ADR-015), using **MVVM** presentation and **unidirectional data flow (UDF)**. Home screen widgets are treated as an **independent subsystem** (`widget.*` packages), not as ordinary app screens.
+Glassy is a native Android, single-activity Jetpack Compose application built with **Clean Architecture layers organised as packages inside one Gradle module** (`:app`, package `com.lumina.glasswidgets.app` — ADR-015), using **MVVM** presentation and **unidirectional data flow (UDF)**. Home screen widgets are treated as an **independent subsystem** (`widget.*` packages), not as ordinary app screens.
 
 ```
-                 com.glassy.widgets  (single :app module)
+                 com.lumina.glasswidgets.app  (single :app module)
    ┌─────────────────────────────────────────────────────────────┐
    │ root · di · ui      GlassyApplication, MainActivity,         │
    │                     MainViewModel, GlassyApp (Nav 3), DI     │
@@ -57,7 +57,7 @@ Glassy is a native Android, single-activity Jetpack Compose application built wi
 | `core.model` | Shared immutable models, IDs, enums | `WidgetCategory` (20), `WidgetSize`, `GlassMaterial` (8), `WidgetTemplateId`, `WidgetInstanceId`, `ThemeMode` |
 | `core.designsystem` | Tokens and theme | Palette, spacing, radius, size, elevation tokens; Light / Dark / AMOLED schemes; `GlassyTheme` |
 | `domain` | Repository contracts, business rules, use cases (when justified) | `ThemePreferenceRepository` |
-| `data` | Repository implementations, mapping, caching, DI bindings | `InMemoryThemePreferenceRepository` (**temporary**, AUD-009), `DataModule` |
+| `data` | Repository implementations, mapping, caching, DI bindings | `DataStoreThemePreferenceRepository`, `DataModule` |
 | `feature.home` | Home presentation | `HomeNavKey`, `homeEntry()`, temporary smoke-test `HomeScreen` |
 | `widget.engine` | Widget contracts: templates, configuration, validation | `WidgetTemplate`, `WidgetCapability`, `WidgetConfiguration`, `WidgetConfigurationValidator` |
 

@@ -29,9 +29,9 @@ Status values: **Proposed · Approved · Superseded · Rejected · Provisional**
 
 ### ADR-004 — Application identity
 - **Context:** The template applicationId `com.ozair.glassy_widgets_muhammad_faizyaab` was off-brand and permanent once published (AUD-002).
-- **Decision:** Namespace and applicationId `com.glassy.widgets`; app name "Glassy Widgets"; versionName 0.1.0, versionCode 1. Checked: not present on Google Play (HTTP 404); distinct from competitor `com.glassywidgets.app`.
+- **Decision:** Namespace and applicationId `com.lumina.glasswidgets.app`; app name "Glassy Widgets: Widget & Icons"; versionName 0.1.0, versionCode 1. Updated 2026-12-16 at the user's request (new name and ID); Google Play availability of this ID not checked.
 - **Alternatives:** Reverse-domain of an owned domain; keeping template ID.
-- **Consequences:** ID is permanent after first Play release. `com.glassy` does not imply domain ownership; Play does not require it.
+- **Consequences:** ID is permanent after first Play release. `com.lumina` does not imply domain ownership; Play does not require it.
 - **Status:** Approved (user, 2026-12-14) · **Date:** 2026-12-14
 
 ### ADR-005 — Replace the template with a modular foundation
@@ -89,7 +89,7 @@ Status values: **Proposed · Approved · Superseded · Rejected · Provisional**
 - **Context:** `domain`/`data`/Hilt wiring needed a real, end-to-end contract; DataStore is not yet approved.
 - **Decision:** `InMemoryThemePreferenceRepository` implements `ThemePreferenceRepository`; clearly labelled temporary.
 - **Consequences:** Preference resets on process death (AUD-009). Replace with DataStore implementation.
-- **Status:** Provisional · **Date:** 2026-12-14
+- **Status:** Superseded (SESSION-022): `DataStoreThemePreferenceRepository` persists theme, accent and the animation switch in the existing Preferences DataStore · **Date:** 2026-12-14
 
 ### ADR-014 — JUnit 4 for all tests
 - **Context:** Android instrumentation and Compose UI tests use JUnit 4; mixing JUnit 5/6 for JVM modules adds configuration.
@@ -98,8 +98,34 @@ Status values: **Proposed · Approved · Superseded · Rejected · Provisional**
 - **Status:** Approved (Stage A plan) · **Date:** 2026-12-14
 
 ### ADR-015 — Single Gradle module with layered packages
-- **Context:** After the multi-module foundation was built, the user asked for the whole structure to live inside the app's `com.glassy.widgets` package rather than as separate root-level folders (`core/`, `data/`, `feature/`, …).
-- **Decision:** One Gradle module (`:app`). Layers are packages: `com.glassy.widgets.core.{common,model,designsystem}`, `.domain`, `.data`, `.feature.<name>`, `.widget.engine`, plus root/`di`/`ui` for app wiring. `build-logic` convention plugins removed; configuration in `app/build.gradle.kts`. Package names were kept identical to the former module namespaces.
+- **Context:** After the multi-module foundation was built, the user asked for the whole structure to live inside the app's `com.lumina.glasswidgets.app` package rather than as separate root-level folders (`core/`, `data/`, `feature/`, …).
+- **Decision:** One Gradle module (`:app`). Layers are packages: `com.lumina.glasswidgets.app.core.{common,model,designsystem}`, `.domain`, `.data`, `.feature.<name>`, `.widget.engine`, plus root/`di`/`ui` for app wiring. `build-logic` convention plugins removed; configuration in `app/build.gradle.kts`. Package names were kept identical to the former module namespaces.
 - **Alternatives:** Keep the 8-module structure (ADR-005) — stronger compile-time boundary enforcement and build parallelism, but more Gradle files.
 - **Consequences:** Simpler project tree and build. Layer boundaries (no Android in pure layers, no feature→feature, no domain→data) are no longer compiler-enforced; they are enforced by review and the import check in `PROJECT_STRUCTURE.md` §4. Extraction to modules later is mechanical because package names match. `TYPESAFE_PROJECT_ACCESSORS` no longer used.
 - **Status:** Approved (user, 2026-12-15) · **Date:** 2026-12-15
+
+## ADR-016 - Weather: Open-Meteo, platform JobScheduler, no HTTP library
+- **Status:** Provisional (implemented SESSION-018), 2026-12-16
+- **Decision:** Open-Meteo forecast and geocoding behind a `WeatherProvider` interface; `HttpURLConnection` plus `kotlinx-serialization-json` 1.9.0 for parsing; `JobScheduler` instead of WorkManager.
+- **Consequences:** No API key or new runtime library beyond the JSON parser. The free tier is non-commercial only, so a commercial release needs a paid plan or another provider. Jobs are not persisted across reboot; the widget update after boot re-arms them.
+
+## ADR-017 — Music widget uses media sessions through a notification listener
+
+- **Status:** Provisional (2026-12-16, SESSION-019; requested by the Screen 27 specification)
+- **Context:** Android exposes other apps' media sessions (`MediaSessionManager.getActiveSessions`) only to holders of notification access or a privileged permission.
+- **Decision:** Declare a `NotificationListenerService` that processes no notifications (delivery disabled by manifest meta-data on Android 12+), request access only from Music Studio after an explanation, and read sessions, metadata and artwork in memory only. Widget buttons go through a non-exported receiver. No foreground service, polling or alarms.
+- **Consequences:** Broad permission with Play review exposure; player compatibility varies; updates stop if the system unbinds the listener. See audit RISK-020.
+
+## ADR-018 — Fusion is a flat component list in design extras, drawn as nested RemoteViews
+
+- **Status:** Provisional (2026-12-16, SESSION-020; requested by the Screen 28 specification)
+- **Context:** A Fusion widget must show real data from several categories with separate tap targets, without breaking saved designs or duplicating providers.
+- **Decision:** Store components as versioned `f.*` keys in `WidgetDesign.extras`; treat each component as an ordinary `WidgetDesign` of its category (`asComponent`, `parts()`) so specs, panels, painters and scheduling are reused. Render with two fixed weighted layouts and one nested RemoteViews per component; one geometry function serves preview and widget.
+- **Consequences:** No codec or schema change; no freeform placement or nesting of Fusion; nested weights (lint warnings); launcher behaviour unverified. See audit RISK-021.
+
+## ADR-019 — AdMob ads with Firebase (approved by owner request, 2026-12-16)
+
+Ads (banner, native, interstitial, app open) and Firebase Analytics, Crashlytics and Remote Config live in `core/ads`.
+Switches and unit IDs come from the Remote Config value `ads_config_json`; missing IDs fall back to Google test units.
+Firebase plugins apply only when `app/google-services.json` exists. Library versions are held back to stay on Kotlin 2.2.10.
+Holographic, Neon and Luxury materials unlock for the app session after a watched rewarded ad; no subscriptions or purchases.

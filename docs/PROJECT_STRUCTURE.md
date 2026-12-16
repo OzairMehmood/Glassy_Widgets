@@ -1,6 +1,6 @@
 # Glassy — Project Structure
 
-> Actual structure as of SESSION-002 (2026-12-15). **Single Gradle module (`:app`)**; every layer is a package under `com.glassy.widgets` (ADR-015). Build outputs, `.gradle/`, `.kotlin/`, `.idea/` and `local.properties` are untracked and omitted.
+> Actual structure as of SESSION-002 (2026-12-15). **Single Gradle module (`:app`)**; every layer is a package under `com.lumina.glasswidgets.app` (ADR-015). Build outputs, `.gradle/`, `.kotlin/`, `.idea/` and `local.properties` are untracked and omitted.
 
 ## 1. Directory Tree
 
@@ -13,7 +13,7 @@ Code/
 │       │   ├── AndroidManifest.xml
 │       │   ├── keepRules/rules.keep        R8 keep rules (AGP 9 location)
 │       │   ├── res/                        launcher icons, values/ (strings, colors, themes), values-night/, xml/
-│       │   └── kotlin/com/glassy/widgets/
+│       │   └── kotlin/com/lumina/glasswidgets/app/
 │       │       ├── GlassyApplication.kt    @HiltAndroidApp
 │       │       ├── MainActivity.kt         single activity
 │       │       ├── MainViewModel.kt        app-level state (theme mode)
@@ -35,7 +35,7 @@ Code/
 │       │       │   └── repository/ThemePreferenceRepository.kt
 │       │       ├── data/
 │       │       │   ├── di/DataModule.kt
-│       │       │   └── repository/InMemoryThemePreferenceRepository.kt
+│       │       │   └── repository/DataStoreThemePreferenceRepository.kt
 │       │       ├── feature/
 │       │       │   └── home/
 │       │       │       ├── navigation/HomeNavigation.kt
@@ -44,11 +44,11 @@ Code/
 │       │           └── engine/
 │       │               ├── template/       WidgetTemplate, WidgetCapability
 │       │               └── configuration/  WidgetConfiguration, WidgetConfigurationValidator
-│       ├── test/kotlin/com/glassy/widgets/          mirrors main packages
+│       ├── test/kotlin/com/lumina/glasswidgets/app/          mirrors main packages
 │       │   ├── MainViewModelTest.kt
-│       │   ├── data/repository/InMemoryThemePreferenceRepositoryTest.kt
+│       │   ├── data/repository/DataStoreThemePreferenceRepositoryTest.kt
 │       │   └── widget/engine/{configuration,template}/…Test.kt
-│       └── androidTest/kotlin/com/glassy/widgets/
+│       └── androidTest/kotlin/com/lumina/glasswidgets/app/
 │           └── feature/home/presentation/HomeScreenTest.kt
 ├── docs/            ARCHITECTURE.md · PROJECT_STRUCTURE.md · TECH_STACK.md · DECISIONS.md
 ├── gradle/          libs.versions.toml · gradle-daemon-jvm.properties · wrapper/
@@ -63,7 +63,7 @@ Code/
 
 | Package | Layer | Responsibility |
 |---|---|---|
-| `com.glassy.widgets` (root files), `.di`, `.ui` | App / composition root | Application, MainActivity, app-level ViewModel, navigation host, app-wide DI |
+| `com.lumina.glasswidgets.app` (root files), `.di`, `.ui` | App / composition root | Application, MainActivity, app-level ViewModel, navigation host, app-wide DI |
 | `.core.common` | Core | Dispatcher qualifiers, typed errors |
 | `.core.model` | Core | Shared immutable models, enums, IDs |
 | `.core.designsystem` | Core | Design tokens, `GlassyTheme` |
@@ -84,7 +84,7 @@ Code/
 | `.feature.onboarding`, `.explore`, `.search`, `.widgetdetails`, `.create`, `.editor`, `.simulator`, `.installation`, `.themes`, `.wallpapers`, `.iconpacks`, `.mystudio`, `.community`, `.premium`, `.account`, `.settings`, `.support` | One feature each | Feature approved and scheduled |
 | `.widget.renderer`, `.widget.templates`, `.widget.provider`, `.widget.configuration`, `.widget.scheduler`, `.widget.actions`, `.widget.compatibility` | Widget subsystem (see ARCHITECTURE.md §8) | First real widget |
 
-Shared test helpers (fakes, `MainDispatcherRule`) go in `app/src/test/kotlin/com/glassy/widgets/testing/` when a second test needs them.
+Shared test helpers (fakes, `MainDispatcherRule`) go in `app/src/test/kotlin/com/lumina/glasswidgets/app/testing/` when a second test needs them.
 
 ## 4. Package Dependency Rules
 
@@ -100,12 +100,12 @@ With one Gradle module, these rules are **enforced by convention and code review
 Quick check before committing (should print nothing):
 
 ```bat
-findstr /S /R /C:"^import android" /C:"^import androidx" app\src\main\kotlin\com\glassy\widgets\domain\*.kt app\src\main\kotlin\com\glassy\widgets\core\model\*.kt app\src\main\kotlin\com\glassy\widgets\core\common\*.kt app\src\main\kotlin\com\glassy\widgets\widget\engine\*.kt
+findstr /S /R /C:"^import android" /C:"^import androidx" app\src\main\kotlin\com\lumina\glasswidgets\app\domain\*.kt app\src\main\kotlin\com\lumina\glasswidgets\app\core\model\*.kt app\src\main\kotlin\com\lumina\glasswidgets\app\core\common\*.kt app\src\main\kotlin\com\lumina\glasswidgets\app\widget\engine\*.kt
 ```
 
 ## 5. Naming Conventions
 
-**Packages:** `com.glassy.widgets.<layer>[.<area>]` — e.g. `com.glassy.widgets.feature.home.presentation`. **Source root:** `src/main/kotlin`.
+**Packages:** `com.lumina.glasswidgets.app.<layer>[.<area>]` — e.g. `com.lumina.glasswidgets.app.feature.home.presentation`. **Source root:** `src/main/kotlin`.
 
 | Kind | Pattern | Example |
 |---|---|---|
@@ -115,7 +115,7 @@ findstr /S /R /C:"^import android" /C:"^import androidx" app\src\main\kotlin\com
 | UI state / actions | `<Feature>UiState`, `<Feature>UiAction` | — |
 | Navigation key | `<Feature>NavKey` | `HomeNavKey` |
 | Entry registration | `<feature>Entry()` | `homeEntry()` |
-| Repository contract / impl | `<Thing>Repository` / `<Strategy><Thing>Repository` | `ThemePreferenceRepository` / `InMemoryThemePreferenceRepository` |
+| Repository contract / impl | `<Thing>Repository` / `<Strategy><Thing>Repository` | `ThemePreferenceRepository` / `DataStoreThemePreferenceRepository` |
 | Hilt module | `<Area>Module` | `DataModule`, `CoroutinesModule` |
 | Design tokens | `Glassy<Category>` | `GlassySpacing`, `GlassyPalette` |
 | String resources | `<area>_<screen>_<purpose>` (all in `app/src/main/res/values/strings.xml`) | `feature_home_smoke_title` |
@@ -124,7 +124,7 @@ findstr /S /R /C:"^import android" /C:"^import androidx" app\src\main\kotlin\com
 ## 6. Feature Package Convention
 
 ```text
-com/glassy/widgets/feature/<name>/
+com/lumina/glasswidgets/app/feature/<name>/
 ├── navigation/          <Name>NavKey, <name>Entry()
 └── presentation/
     ├── <Name>Route.kt   (may share a file with Screen while small)
@@ -141,7 +141,7 @@ Create only the files a feature actually needs.
 ## 7. Adding a New Feature
 
 1. Confirm the feature is approved (memory.md §11); read ARCHITECTURE.md §6.
-2. Create `app/src/main/kotlin/com/glassy/widgets/feature/<name>/` following §6.
+2. Create `app/src/main/kotlin/com/lumina/glasswidgets/app/feature/<name>/` following §6.
 3. Add a `@Serializable` `<Name>NavKey` (stable IDs only) and `EntryProviderScope<NavKey>.<name>Entry(...)` taking navigation callbacks as parameters.
 4. Implement Route → Screen → ViewModel (`@HiltViewModel`) → UiState; handle loading, empty, error, offline, and permission-denied states as applicable.
 5. Register `<name>Entry()` in `ui/GlassyApp.kt`.

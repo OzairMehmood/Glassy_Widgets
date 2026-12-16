@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen 24: All Widget Categories -->
+    <string name="cats_eyebrow">DISCOVER YOUR STYLE</string>
+    <string name="cats_title">Find your kind of glass.</string>
+    <string name="cats_subtitle">A widget for every moment of your day.</string>
+    <string name="cats_search_hint">Find a widget category</string>
+    <string name="cats_search_cd">Search widget categories</string>
+    <string name="cats_back_cd">Back</string>
+    <string name="cats_screen_title">Widget categories</string>
+    <string name="cats_available_title">Ready to create</string>
+    <string name="cats_later_title">Coming later</string>
+    <string name="cats_later_body">These categories do not have working widget implementations yet. You can look at the illustrative designs, but they cannot be created or added to your home screen.</string>
+    <string name="cats_status_available">Available</string>
+    <string name="cats_status_later">Not available yet</string>
+    <string name="cats_browse_all">Browse all categories</string>
+    <string name="cats_card_cd">%1$s, %2$s. %3$s</string>
+    <string name="cats_no_match_title">No categories match</string>
+    <string name="cats_no_match_body">Try another word, like clock, battery or photo.</string>
+    <string name="cats_clear_search">Clear search</string>
+    <plurals name="cats_templates">
+        <item quantity="one">%1$d template</item>
+        <item quantity="other">%1$d templates</item>
+    </plurals>
+
+    <!-- Screen 25: Category Details -->
+    <string name="catd_features_title">What you can do</string>
+    <string name="catd_search_hint">Find a template</string>
+    <string name="catd_search_cd">Search templates in %1$s</string>
+    <string name="catd_materials">Glass material</string>
+    <string name="catd_sizes">Size</string>
+    <string name="catd_no_match_title">No templates match</string>
+    <string name="catd_no_match_body">Try a different search or clear the filters.</string>
+    <string name="catd_empty_title">Make the first one yours.</string>
+    <string name="catd_empty_body">Start with a glass style and customize your own widget.</string>
+    <string name="catd_create_widget">Create widget</string>
+    <string name="catd_later_note">%1$s widgets are not available yet. The designs below are illustrative: they show sample values, not your data, and cannot be created or added.</string>
+    <string name="catd_later_cta">Not available yet</string>
+    <string name="catd_later_empty_body">There are no illustrative designs for this category yet.</string>
+    <string name="catd_templates_title">Templates</string>
+    <string name="catd_missing_title">Category not found</string>
+    <string name="catd_missing_body">This category does not exist. Pick one from the list.</string>
+    <string name="catd_hero_cd">%1$s. %2$s</string>
+    <string name="catd_illustrative">Illustrative design, not available to add</string>
+
+    <!-- Short descriptions (cards and search) -->
+    <string name="cat_desc_digital_clock">Large glass numerals that follow your device time.</string>
+    <string name="cat_desc_analog_clock">A glass dial with real hands and your choice of markers.</string>
+    <string name="cat_desc_battery">Your battery level as a ring, bar or minimal glass tile.</string>
+    <string name="cat_desc_calendar">Today\'s date or a month grid on frosted glass.</string>
+    <string name="cat_desc_photo">Your own photo inside a glass frame.</string>
+    <string name="cat_desc_notes">A short note of your own on a glass memo.</string>
+    <string name="cat_desc_countdown">Days left until an event you choose.</string>
+    <string name="cat_desc_shortcuts">Glass icons that open the apps you pick.</string>
+    <string name="cat_desc_weather">Your local forecast, through crystal glass.</string>
+    <string name="cat_desc_music">Shows and controls what your player is playing.</string>
+    <string name="cat_desc_device">Needs a device information source that is not built yet.</string>
+    <string name="cat_desc_fusion">Combine clock, weather, battery and more in one widget.</string>
+
+    <!-- Hero eyebrows and lines -->
+    <string name="cat_eyebrow_digital_clock">EVERY MOMENT MATTERS</string>
+    <string name="cat_eyebrow_analog_clock">TIMELESS BY DESIGN</string>
+    <string name="cat_eyebrow_battery">POWER AT A GLANCE</string>
+    <string name="cat_eyebrow_calendar">THE DAY, FRAMED</string>
+    <string name="cat_eyebrow_photo">YOUR MEMORIES</string>
+    <string name="cat_eyebrow_notes">JUST A FEW WORDS</string>
+    <string name="cat_eyebrow_countdown">SOMETHING TO LOOK FORWARD TO</string>
+    <string name="cat_eyebrow_shortcuts">ONE TAP AWAY</string>
+    <string name="cat_eyebrow_weather">WEATHER, BEAUTIFULLY</string>
+    <string name="cat_eyebrow_music">SOUND IN GLASS</string>
+    <string name="cat_eyebrow_device">COMING LATER</string>
+    <string name="cat_eyebrow_fusion">BETTER TOGETHER</string>
+    <string name="cat_line_digital_clock">Time has never looked this beautiful.</string>
+    <string name="cat_line_analog_clock">A classic dial, rebuilt in glass.</string>
+    <string name="cat_line_battery">See your charge without opening anything.</string>
+    <string name="cat_line_calendar">Keep today in sight.</string>
+    <string name="cat_line_photo">A photo you love, always on your screen.</string>
+    <string name="cat_line_notes">Keep one thought where you will see it.</string>
+    <string name="cat_line_countdown">Count the days to what matters.</string>
+    <string name="cat_line_shortcuts">Your favourite apps, in glass.</string>
+    <string name="cat_line_unavailable">This category has no working widget yet.</string>
+    <string name="cat_cta_digital_clock">Create a clock widget</string>
+    <string name="cat_cta_analog_clock">Create an analog clock widget</string>
+    <string name="cat_cta_battery">Create a battery widget</string>
+    <string name="cat_cta_calendar">Create a calendar widget</string>
+    <string name="cat_cta_photo">Create a photo widget</string>
+    <string name="cat_cta_notes">Create a notes widget</string>
+    <string name="cat_cta_countdown">Create a countdown widget</string>
+    <string name="cat_cta_shortcuts">Create a shortcuts widget</string>
+
+    <!-- Features: only what the renderers support today -->
+    <string name="cat_feat_digital_clock_1">Shows your device time</string>
+    <string name="cat_feat_digital_clock_2">Choose the font and size</string>
+    <string name="cat_feat_digital_clock_3">Glass materials and colours</string>
+    <string name="cat_feat_analog_clock_1">Real clock hands</string>
+    <string name="cat_feat_analog_clock_2">Four face styles</string>
+    <string name="cat_feat_analog_clock_3">Arabic, Roman or minimal markers</string>
+    <string name="cat_feat_battery_1">Your battery level</string>
+    <string name="cat_feat_battery_2">Charging and low colours</string>
+    <string name="cat_feat_battery_3">Ring, bar, vertical or minimal</string>
+    <string name="cat_feat_calendar_1">Your device date</string>
+    <string name="cat_feat_calendar_2">Date, week and month layouts</string>
+    <string name="cat_feat_calendar_3">Highlight colours for today and weekends</string>
+    <string name="cat_feat_photo_1">A photo you pick yourself</string>
+    <string name="cat_feat_photo_2">Fit, stretch or crop</string>
+    <string name="cat_feat_photo_3">Glass frame and caption</string>
+    <string name="cat_feat_notes_1">Your own title and text</string>
+    <string name="cat_feat_notes_2">Choose the font and size</string>
+    <string name="cat_feat_notes_3">Glass note styles</string>
+    <string name="cat_feat_countdown_1">Pick an event date and time</string>
+    <string name="cat_feat_countdown_2">Days and hours left, updated periodically</string>
+    <string name="cat_feat_countdown_3">Your own message when it arrives</string>
+    <string name="cat_feat_shortcuts_1">Apps you choose</string>
+    <string name="cat_feat_shortcuts_2">Tap an icon to open the app</string>
+    <string name="cat_feat_shortcuts_3">Single, row or grid layouts</string>
+</resources>

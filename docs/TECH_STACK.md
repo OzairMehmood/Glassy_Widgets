@@ -32,6 +32,8 @@
 | Compose BOM | 2026.12.00 (UI 1.13.1, Material 3 1.5.0) | `core.designsystem`, `feature`, app |
 | AndroidX Core KTX | 1.19.1 | app |
 | AndroidX Activity Compose | 1.13.0 | app |
+| AndroidX Core SplashScreen | 1.2.0 | app (launch theme, `installSplashScreen`) |
+| AndroidX DataStore Preferences | 1.3.0 | `data` (onboarding flag; approved SESSION-005) |
 | AndroidX Lifecycle (runtime-compose, viewmodel) | 2.11.1 | app |
 | Navigation 3 (runtime, ui) | 1.2.2 | `ui`, `feature` |
 | Hilt (android, compiler) | 2.59.2 | app, `data`, `di` |
@@ -91,3 +93,11 @@ Not installed. Each requires approval and its own compatibility check against Ko
 - No instrumentation tests have run (no device/emulator; AUD-010).
 - The release build (R8) compiles but has not been launched on a device (AUD-014).
 - Fonts: platform default fallback until licensed font assets are approved.
+
+## SESSION-018 addition
+- `org.jetbrains.kotlinx:kotlinx-serialization-json` 1.9.0 (same version ref as `-core`, Kotlin 2.2 compatible): parses weather responses via the JSON tree API.
+
+## Ads and Firebase (2026-12-16)
+
+play-services-ads 25.5.0, Firebase BoM 34.19.0, google-services 4.6.0, firebase-crashlytics-gradle 3.0.8.
+play-services-ads 25.6.0 and BoM 35.x need a newer Kotlin than 2.2.10 (metadata 2.4).

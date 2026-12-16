@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Static version of GlassyBrandLogo for the system splash (150dp mark centred in the 288dp icon canvas). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+    <group android:pivotX="144" android:pivotY="144" android:rotation="-13">
+        <path
+            android:pathData="M104,85.5 H151 A18.5,18.5 0 0 1 169.5,104 V151 A18.5,18.5 0 0 1 151,169.5 H104 A18.5,18.5 0 0 1 85.5,151 V104 A18.5,18.5 0 0 1 104,85.5 Z"
+            android:strokeColor="#26F4F7FC"
+            android:strokeWidth="1.2">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="85.5" android:startY="85.5" android:endX="169.5" android:endY="169.5">
+                    <item android:offset="0" android:color="#4D83B9FF" />
+                    <item android:offset="0.5" android:color="#4D9BEBD9" />
+                    <item android:offset="1" android:color="#4DB5A7F5" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path
+            android:pathData="M137,118.5 H184 A18.5,18.5 0 0 1 202.5,137 V184 A18.5,18.5 0 0 1 184,202.5 H137 A18.5,18.5 0 0 1 118.5,184 V137 A18.5,18.5 0 0 1 137,118.5 Z"
+            android:strokeColor="#B3F4F7FC"
+            android:strokeWidth="1.2">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="118.5" android:startY="118.5" android:endX="202.5" android:endY="202.5">
+                    <item android:offset="0" android:color="#9E83B9FF" />
+                    <item android:offset="0.5" android:color="#9E9BEBD9" />
+                    <item android:offset="1" android:color="#9EB5A7F5" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path
+            android:fillColor="#F4F7FC"
+            android:pathData="M160.5,147 Q161.1,159.1 174,160.5 Q161.1,161.9 160.5,174 Q159.9,161.9 147,160.5 Q159.9,159.1 160.5,147 Z" />
+    </group>
+</vector>

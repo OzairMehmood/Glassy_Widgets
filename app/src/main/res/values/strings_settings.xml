@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_eyebrow">MAKE IT YOURS</string>
+    <string name="settings_title">Settings.</string>
+    <string name="settings_subtitle">Your experience, your preferences.</string>
+    <string name="settings_back_cd">Back</string>
+    <string name="settings_version">Version %1$s</string>
+
+    <string name="settings_group_personalization">Personalization</string>
+    <string name="settings_group_widgets">Widget Experience</string>
+    <string name="settings_group_data">Your Data</string>
+    <string name="settings_group_support">Support &amp; Information</string>
+
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_system">System default</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_language">Language</string>
+    <!-- Each translation names its own language here. -->
+    <string name="settings_language_current">English</string>
+
+    <string name="settings_permissions">Permissions</string>
+    <string name="settings_permissions_body">Access used by your widgets</string>
+    <string name="settings_permissions_status">Approximate location: %1$s · Music access: %2$s</string>
+    <string name="settings_on">on</string>
+    <string name="settings_off">off</string>
+    <string name="settings_performance">Widget performance</string>
+    <string name="settings_performance_body">How your widgets stay up to date</string>
+    <plurals name="settings_widget_count">
+        <item quantity="one">%1$d widget on your home screen</item>
+        <item quantity="other">%1$d widgets on your home screen</item>
+    </plurals>
+
+    <string name="settings_backup">Backup &amp; restore</string>
+    <string name="settings_backup_body">Keep your designs safe</string>
+    <string name="settings_help">Help &amp; support</string>
+    <string name="settings_help_body">Guidance for using Glassy Widgets</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_privacy_body">How your information is handled</string>
+    <string name="settings_about">About Glassy Widgets</string>
+    <string name="settings_about_body">The app and its credits</string>
+
+    <string name="settings_appearance_status">%1$s · %2$s</string>
+
+    <string name="appearance_eyebrow">PERSONALIZE YOUR EXPERIENCE</string>
+    <string name="appearance_title">Make it yours.</string>
+    <string name="appearance_subtitle">A beautiful experience, your way.</string>
+    <string name="appearance_accent">Accent colour</string>
+    <string name="accent_aurora_blue">Aurora Blue</string>
+    <string name="accent_ice_mint">Ice Mint</string>
+    <string name="accent_soft_lavender">Soft Lavender</string>
+    <string name="accent_rose_crystal">Rose Crystal</string>
+    <string name="accent_champagne">Champagne</string>
+    <string name="appearance_animations">Animations</string>
+    <string name="appearance_animations_title">Decorative animations</string>
+    <string name="appearance_animations_body">Entrances, transitions and press effects in the app</string>
+    <string name="appearance_animations_system_off">Your device has animations turned off, so they stay off here.</string>
+    <string name="appearance_language_body">The only language available for now.</string>
+    <string name="appearance_save_failed">Couldn\'t save that change. Please try again.</string>
+
+    <string name="permissions_eyebrow">WIDGET EXPERIENCE</string>
+    <string name="permissions_title">Smooth by design.</string>
+    <string name="permissions_subtitle">Manage access and keep your widgets up to date.</string>
+    <string name="permissions_unknown">Status unknown</string>
+    <string name="permissions_settings_unavailable">This setting isn\'t available on this device.</string>
+    <string name="permissions_app_settings">Open app settings</string>
+    <string name="permissions_location">Location</string>
+    <string name="permissions_location_granted">Granted</string>
+    <string name="permissions_location_approximate">Granted · approximate only</string>
+    <string name="permissions_location_denied">Not allowed</string>
+    <string name="permissions_location_unavailable">Unavailable · location is off or this device has none</string>
+    <string name="permissions_location_body">Used only when you tap “Use my location” in a weather widget. Searching for a city needs no access.</string>
+    <string name="permissions_location_allow">Allow approximate location</string>
+    <string name="permissions_location_settings">Open location settings</string>
+    <string name="permissions_music">Music</string>
+    <string name="permissions_music_access_on">Notification access: allowed</string>
+    <string name="permissions_music_access_off">Notification access: not allowed</string>
+    <string name="permissions_listener_connected">Listener: connected</string>
+    <string name="permissions_listener_disconnected">Listener: not connected</string>
+    <string name="permissions_music_body">Android only shares what is playing with apps that have notification access. That access is broad: it lets an app read your notifications. Glassy Widgets uses it for media sessions only and processes no notification content.</string>
+    <string name="permissions_listener_hint">Access is allowed but Android hasn\'t connected the listener yet. Turning access off and on again can help.</string>
+    <string name="permissions_music_settings">Open notification access</string>
+    <string name="permissions_photos">Photos</string>
+    <string name="permissions_photos_body">Photo widgets use the Android Photo Picker. Glassy Widgets receives only the picture you choose, so no storage permission is needed.</string>
+
+    <string name="performance_limits">Android decides when background updates run. Battery saving can delay them, and your launcher decides when a widget is redrawn.</string>
+    <string name="performance_loading">Reading your widgets…</string>
+    <string name="performance_battery">Battery optimization</string>
+    <string name="performance_battery_restricted">Background activity is restricted</string>
+    <string name="performance_battery_optimized">Optimized by Android</string>
+    <string name="performance_battery_unrestricted">Not battery optimized</string>
+    <string name="performance_battery_body">Glassy Widgets never asks for an exemption. You can change this in Android settings.</string>
+    <string name="performance_battery_settings">Open battery settings</string>
+    <string name="performance_weather">Weather refresh</string>
+    <string name="performance_weather_body">The interval is a request. Installed weather widgets share the shortest one.</string>
+    <string name="performance_weather_none">No saved design shows weather yet.</string>
+    <plurals name="performance_every_minutes">
+        <item quantity="one">Every %1$d minute</item>
+        <item quantity="other">Every %1$d minutes</item>
+    </plurals>
+    <string name="performance_no_place">No location set</string>
+    <string name="performance_edit_weather">Weather settings for %1$s</string>
+    <string name="performance_edit_fusion">Fusion settings for %1$s</string>
+    <string name="performance_refresh">Refresh installed widgets</string>
+    <string name="performance_refresh_body">Asks Android to redraw your widgets. Weather is fetched once per location, and not again within 2 minutes.</string>
+    <string name="performance_refresh_button">Refresh now</string>
+    <string name="performance_refreshing">Requesting…</string>
+    <string name="performance_refresh_failed">The update couldn\'t be requested. Please try again.</string>
+    <plurals name="performance_requested">
+        <item quantity="one">Update requested for %1$d widget.</item>
+        <item quantity="other">Update requested for %1$d widgets.</item>
+    </plurals>
+    <string name="performance_weather_failed">Weather for %1$s wasn\'t updated: %2$s</string>
+    <string name="performance_failure_offline">no connection</string>
+    <string name="performance_failure_limited">too many requests, try later</string>
+    <string name="performance_failure_server">the weather service didn\'t answer correctly</string>
+    <string name="performance_diagnostics">Widget diagnostics</string>
+    <string name="performance_load_failed">Couldn\'t read your widgets.</string>
+    <string name="performance_retry">Try again</string>
+    <string name="performance_unconfigured">Waiting for a design: %1$d</string>
+    <string name="performance_missing_design">Design was deleted: %1$d</string>
+    <string name="performance_fetched">%1$s: forecast fetched %2$s</string>
+    <string name="performance_no_forecast">%1$s: no forecast stored yet</string>
+    <string name="performance_without_place">Weather widgets without a location: %1$d</string>
+    <string name="performance_music_blocked">Music widgets that can\'t see what is playing: %1$d</string>
+    <string name="performance_diagnostics_note">Glassy Widgets can\'t see when a launcher drew a widget, and background failures aren\'t recorded.</string>
+    <string name="performance_manage">Manage installed widgets</string>
+</resources>

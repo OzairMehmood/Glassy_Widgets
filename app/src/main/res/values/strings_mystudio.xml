@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mystudio_eyebrow">YOUR CREATIVE WORLD</string>
+    <string name="mystudio_title">My Studio</string>
+    <string name="mystudio_subtitle">Everything you\'ve imagined, made yours.</string>
+    <string name="mystudio_settings_cd">Settings</string>
+
+    <string name="mystudio_hero_eyebrow">MADE BY YOU</string>
+    <string name="mystudio_hero_title">Your creativity, on display.</string>
+    <string name="mystudio_hero_body">Create something uniquely yours.</string>
+    <string name="mystudio_new_widget">New widget</string>
+
+    <string name="mystudio_stat_installed">Installed</string>
+    <string name="mystudio_stat_creations">Creations</string>
+    <string name="mystudio_stat_drafts">Drafts</string>
+    <string name="mystudio_stat_unavailable">–</string>
+    <string name="mystudio_stat_cd">%1$s: %2$s. Opens the list.</string>
+    <string name="mystudio_stat_cd_unavailable">%1$s: unavailable right now. Opens the list.</string>
+
+    <string name="mystudio_loading">Loading your studio</string>
+
+    <string name="mystudio_installed_title">On your home screen</string>
+    <string name="mystudio_manage">Manage</string>
+    <string name="mystudio_installed_status">Installed on home screen</string>
+    <string name="mystudio_installed_unavailable">Glassy Widgets can\'t check your home screen right now. Pull back to this screen to try again.</string>
+    <string name="mystudio_installed_empty_title">Your home screen is waiting.</string>
+    <string name="mystudio_installed_empty_body">Add your first widget and make it yours.</string>
+    <string name="mystudio_explore_widgets">Explore widgets</string>
+    <plurals name="mystudio_shared_by">
+        <item quantity="one">Shared by %d widget</item>
+        <item quantity="other">Shared by %d widgets</item>
+    </plurals>
+    <plurals name="mystudio_without_design">
+        <item quantity="one">%d widget on your home screen has no design. Tap it there to choose one.</item>
+        <item quantity="other">%d widgets on your home screen have no design. Tap them there to choose one.</item>
+    </plurals>
+
+    <string name="mystudio_creations_title">My creations</string>
+    <string name="mystudio_view_all">View all</string>
+    <string name="mystudio_creations_empty">Your own designs will appear here.</string>
+    <string name="mystudio_start_creating">Start creating</string>
+
+    <string name="mystudio_drafts_title">Continue creating</string>
+    <string name="mystudio_untitled_draft">Untitled draft</string>
+    <string name="mystudio_draft_new">New draft</string>
+    <string name="mystudio_draft_unsaved">Unsaved edits</string>
+    <string name="mystudio_edited">Edited %s</string>
+    <string name="mystudio_continue">Continue editing</string>
+
+    <string name="mystudio_meta">%1$s · %2$s</string>
+    <string name="mystudio_preview_cd">Preview of %s</string>
+    <string name="mystudio_more_cd">More actions for %s</string>
+    <string name="mystudio_open_cd">%1$s, %2$s. Opens the editor.</string>
+
+    <string name="mystudio_action_edit">Edit design</string>
+    <string name="mystudio_action_preview">Preview design</string>
+    <string name="mystudio_action_refresh">Refresh widget</string>
+    <string name="mystudio_action_info">Widget information</string>
+    <string name="mystudio_action_remove_help">How to remove</string>
+    <string name="mystudio_action_rename">Rename</string>
+    <string name="mystudio_action_duplicate">Duplicate</string>
+    <string name="mystudio_action_duplicate_draft">Duplicate draft</string>
+    <string name="mystudio_action_add_home">Add to home screen</string>
+    <string name="mystudio_action_delete">Delete</string>
+    <string name="mystudio_action_delete_draft">Delete draft</string>
+
+    <string name="mystudio_cancel">Cancel</string>
+    <string name="mystudio_close">Close</string>
+    <string name="mystudio_save">Save</string>
+    <string name="mystudio_rename_title">Rename design</string>
+    <string name="mystudio_rename_label">Name</string>
+    <string name="mystudio_rename_error">Use 1 to 40 characters.</string>
+
+    <string name="mystudio_delete_title">Delete \"%s\"?</string>
+    <string name="mystudio_delete_body">This permanently deletes the design and any unsaved edits to it. Photos that only this design used are removed; photos shared with other designs are kept.</string>
+    <plurals name="mystudio_delete_linked">
+        <item quantity="one">%d widget on your home screen uses this design. It will be unlinked and show a \"choose a design\" placeholder until you pick another design or remove it from your home screen.</item>
+        <item quantity="other">%d widgets on your home screen use this design. They will be unlinked and show a \"choose a design\" placeholder until you pick another design or remove them from your home screen.</item>
+    </plurals>
+    <string name="mystudio_delete_draft_title">Delete draft?</string>
+    <string name="mystudio_delete_draft_saved">Your unsaved edits will be lost. The saved design stays as it is.</string>
+    <string name="mystudio_delete_draft_new">This draft was never saved, so it will be deleted for good.</string>
+
+    <string name="mystudio_shared_title">Shared design</string>
+    <plurals name="mystudio_shared_body">
+        <item quantity="one">%d widget uses this design.</item>
+        <item quantity="other">%d widgets use this design. Saving your changes may update all of them.</item>
+    </plurals>
+    <string name="mystudio_edit_shared">Edit shared design</string>
+    <string name="mystudio_edit_copy">Edit an independent copy</string>
+
+    <string name="mystudio_info_title">Widget information</string>
+    <string name="mystudio_info_design">Design: %s</string>
+    <string name="mystudio_info_category">Category: %s</string>
+    <string name="mystudio_info_size">Preferred size: %s</string>
+    <string name="mystudio_info_id">Widget ID: %d</string>
+    <string name="mystudio_info_note">Your launcher decides the real size and position, and Glassy Widgets can\'t see which page a widget is on. Refresh asks Android to redraw it; the launcher decides when.</string>
+    <string name="mystudio_remove_title">Remove a widget</string>
+    <string name="mystudio_remove_body">Touch and hold the widget on your home screen, then choose Remove, or drag it to Remove. The wording differs between launchers. Glassy Widgets can\'t remove a widget from your launcher for you.</string>
+
+
+    <string name="mystudio_msg_renamed">Renamed to \"%s\"</string>
+    <string name="mystudio_msg_duplicated">Duplicated \"%s\"</string>
+    <string name="mystudio_msg_design_deleted">Deleted \"%s\"</string>
+    <string name="mystudio_msg_draft_deleted">Draft deleted</string>
+    <string name="mystudio_msg_refreshed">Update requested for \"%s\". Your launcher decides when it redraws.</string>
+    <string name="mystudio_msg_copy">Created \"%s\". Opening the editor.</string>
+    <string name="mystudio_msg_rename_failed">Couldn\'t rename. Check free storage and try again.</string>
+    <string name="mystudio_msg_duplicate_failed">Couldn\'t duplicate. Check free storage and try again.</string>
+    <string name="mystudio_msg_delete_failed">Couldn\'t delete. Try again.</string>
+    <string name="mystudio_msg_refresh_failed">Couldn\'t refresh the widget. Try again.</string>
+    <string name="mystudio_msg_copy_failed">Couldn\'t create the copy. Check free storage and try again.</string>
+
+    <!-- Screens 22 and 23: shared -->
+    <string name="mystudio_back_cd">Back</string>
+    <string name="mystudio_retry">Retry</string>
+    <string name="mystudio_load_failed_title">Couldn\'t load your designs.</string>
+    <string name="mystudio_load_failed_body">Your saved designs couldn\'t be read, so nothing is shown. Nothing was changed.</string>
+    <string name="mystudio_clear_filters">Clear filters</string>
+    <string name="mystudio_search_clear_cd">Clear search</string>
+    <string name="mystudio_filter_all">All</string>
+    <string name="mystudio_sort_label">Sort: %s</string>
+    <string name="mystudio_sort_recent">Recently edited</string>
+    <string name="mystudio_sort_oldest">Oldest edited</string>
+    <string name="mystudio_sort_name_asc">Name A–Z</string>
+    <string name="mystudio_sort_name_desc">Name Z–A</string>
+    <string name="mystudio_sort_category">Category</string>
+    <string name="mystudio_showing">Showing %1$d of %2$d</string>
+    <string name="mystudio_create_widget">Create widget</string>
+    <string name="mystudio_select">Select</string>
+
+    <!-- Screen 22: Installed widgets manager -->
+    <string name="mystudio_installed_bar">Installed widgets</string>
+    <string name="mystudio_installed_eyebrow">WIDGET MANAGEMENT</string>
+    <string name="mystudio_installed_heading">Installed widgets.</string>
+    <string name="mystudio_installed_desc">Manage the widgets that make your screen yours.</string>
+    <string name="mystudio_inventory_refresh_cd">Check my home screen again</string>
+    <string name="mystudio_summary_active">Active widgets</string>
+    <string name="mystudio_summary_on_home">On your home screen</string>
+    <string name="mystudio_summary_checking">Checking your home screen…</string>
+    <string name="mystudio_summary_cd">%s active widgets on your home screen</string>
+    <string name="mystudio_installed_search">Search installed widgets</string>
+    <string name="mystudio_installed_none_title">No widgets installed yet.</string>
+    <string name="mystudio_installed_none_body">Add your favourite designs to your home screen.</string>
+    <string name="mystudio_installed_nomatch">No matching widgets.</string>
+    <string name="mystudio_inventory_failed_title">Couldn\'t check your home screen.</string>
+    <string name="mystudio_inventory_failed_body">Android didn\'t answer. Your widgets and saved designs are unchanged, and nothing was removed.</string>
+    <string name="mystudio_quick_edit">Edit</string>
+    <string name="mystudio_quick_preview">Preview</string>
+    <string name="mystudio_quick_refresh">Refresh</string>
+    <string name="mystudio_quick_cd">%1$s %2$s</string>
+    <string name="mystudio_unbound_title">Needs a design</string>
+    <string name="mystudio_unbound_none">No design has been chosen for this widget.</string>
+    <string name="mystudio_unbound_missing">The design this widget used was deleted.</string>
+    <string name="mystudio_unbound_choose">Choose design</string>
+    <string name="mystudio_unbound_repair">Repair configuration</string>
+    <string name="mystudio_choose_title">Choose a design</string>
+    <string name="mystudio_choose_body">Pick the design for widget %d. Nothing is chosen for you.</string>
+    <string name="mystudio_choose_empty">You have no saved designs of a supported category yet. Create one first.</string>
+    <string name="mystudio_choose_use">Use</string>
+    <string name="mystudio_choose_use_cd">Use %s</string>
+    <plurals name="mystudio_stale_note">
+        <item quantity="one">%d saved link belongs to a widget that is no longer on your home screen. Check again to remove it.</item>
+        <item quantity="other">%d saved links belong to widgets that are no longer on your home screen. Check again to remove them.</item>
+    </plurals>
+    <string name="mystudio_guidance_title">Removing a widget</string>
+    <string name="mystudio_info_not_shared">Not shared with other widgets</string>
+
+    <!-- Screen 23: Creations and drafts manager -->
+    <string name="mystudio_library_bar">Creative library</string>
+    <string name="mystudio_library_eyebrow">YOUR CREATIVE LIBRARY</string>
+    <string name="mystudio_library_heading">Made by you.</string>
+    <string name="mystudio_library_desc">Every idea, every detail, every creation.</string>
+    <string name="mystudio_tab_creations">Creations</string>
+    <string name="mystudio_tab_drafts">Drafts</string>
+    <string name="mystudio_tab_label">%1$s (%2$d)</string>
+    <string name="mystudio_search_creations">Search creations</string>
+    <string name="mystudio_search_drafts">Search drafts</string>
+    <string name="mystudio_creations_none_title">Your ideas start here.</string>
+    <string name="mystudio_creations_none_body">Create your first glass widget and make it yours.</string>
+    <string name="mystudio_drafts_none_title">No unfinished designs.</string>
+    <string name="mystudio_drafts_none_body">Your future creations will appear here.</string>
+    <string name="mystudio_library_nomatch">No matching designs.</string>
+    <string name="mystudio_select_all">Select all</string>
+    <string name="mystudio_clear_selection">Clear</string>
+    <string name="mystudio_done">Done</string>
+    <string name="mystudio_delete_selected">Delete</string>
+    <plurals name="mystudio_selected_count">
+        <item quantity="one">%d selected</item>
+        <item quantity="other">%d selected</item>
+    </plurals>
+    <string name="mystudio_select_cd">Select %s</string>
+    <string name="mystudio_selected_state">Selected</string>
+    <string name="mystudio_not_selected_state">Not selected</string>
+    <plurals name="mystudio_delete_many_title">
+        <item quantity="one">Delete %d item?</item>
+        <item quantity="other">Delete %d items?</item>
+    </plurals>
+    <string name="mystudio_delete_many_drafts_body">The unsaved edits in these drafts will be lost. Saved designs stay as they are.</string>
+
+    <string name="mystudio_msg_applied">\"%s\" is now on that widget</string>
+    <string name="mystudio_msg_bulk_deleted">Selected items deleted (%s)</string>
+    <string name="mystudio_msg_bulk_partial">Only %s were deleted. The rest couldn\'t be removed.</string>
+    <string name="mystudio_msg_inventory_ok">Home screen checked. Nothing to clean up.</string>
+    <string name="mystudio_msg_stale_pruned">Home screen checked. Removed %s outdated links.</string>
+    <string name="mystudio_msg_apply_failed">Couldn\'t apply that design. The widget may have been removed.</string>
+    <string name="mystudio_msg_inventory_failed">Couldn\'t check your home screen. Nothing was changed.</string>
+</resources>

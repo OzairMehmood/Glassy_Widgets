@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_eyebrow">HERE FOR YOU</string>
+    <string name="help_title">A little clarity.</string>
+    <string name="help_subtitle">Everything you need to know about Glassy Widgets.</string>
+    <string name="help_section_help">Help</string>
+    <string name="help_section_privacy">Privacy</string>
+    <string name="help_section_about">About</string>
+    <string name="help_expanded">Expanded</string>
+    <string name="help_collapsed">Collapsed</string>
+    <string name="help_open_performance">Open Widget performance</string>
+    <string name="help_open_permissions">Open Permissions</string>
+    <string name="help_open_installed">Manage installed widgets</string>
+    <string name="help_open_backup">Open Backup &amp; restore</string>
+
+    <string name="faq_add_q">How do I add a widget?</string>
+    <string name="faq_add_a">Open Create, choose a category and size, style the design in Glass Studio and save it. Then choose Add to home screen and confirm in your launcher. You can also start from a design in Home or Explore. Some launchers don\'t support adding from an app; add the widget manually then.</string>
+    <string name="faq_customize_q">How do I change a widget I already added?</string>
+    <string name="faq_customize_a">In My Studio, edit the widget\'s design and save it. Every widget that uses that design is redrawn. If several widgets share one design, you can give one of them an independent copy.</string>
+    <string name="faq_resize_q">How do I resize a widget?</string>
+    <string name="faq_resize_a">A new widget may be placed at a 2 × 2 space. Touch and hold it on your home screen, then drag the resize handles. Glassy Widgets redraws it for the new space. Handles and sizes differ between launchers.</string>
+    <string name="faq_remove_q">How do I remove a widget?</string>
+    <string name="faq_remove_a">Touch and hold the widget on your home screen, then choose Remove or drag it to Remove. Glassy Widgets can\'t remove it from your launcher. The design stays in Glassy Widgets until you delete it there.</string>
+    <string name="faq_manual_q">How do I add a widget manually?</string>
+    <string name="faq_manual_a">Save a design first. Touch and hold an empty spot on your home screen, open Widgets, find Glassy Widgets: Widget &amp; Icons and drag Glass Digital Clock onto the screen. Despite its name, this entry can show any saved design: Glassy Widgets then asks which one. A widget still waiting for a design can be tapped to choose one.</string>
+    <string name="faq_weather_q">Why is weather old or missing?</string>
+    <string name="faq_weather_a">Choose a city, or use your location, in the widget\'s weather settings. Automatic refresh can be set to 30 minutes, 1 hour or 3 hours, but Android decides the exact time. You can also use the refresh button on a weather widget, or Refresh now in Widget performance; the same place is fetched at most once every 2 minutes. If a refresh fails, the last saved forecast is shown and is marked as old after a while. The weather service can also limit requests.</string>
+    <string name="faq_music_q">Why doesn\'t my music show?</string>
+    <string name="faq_music_a">Music widgets need notification access, which you turn on in Android settings. They work with apps that publish a standard Android media session; not every player does. Start playing, then choose that player or leave the widget on automatic. Only the buttons the player supports work, there is no seeking, and the progress bar moves only when the widget is redrawn. If it stays stuck, turn notification access off and on again.</string>
+    <string name="faq_fusion_q">What can\'t a Fusion widget do?</string>
+    <string name="faq_fusion_a">It holds two to four components, depending on its size, and not every layout is available at every size. Device information is not available. There is no weather refresh button inside Fusion. Tapping a clock, countdown, notes, weather or photo opens Glassy Widgets rather than another app. Text drawn as a picture does not follow your system font size.</string>
+    <string name="faq_battery_q">Why is a widget updating late?</string>
+    <string name="faq_battery_a">Android and some manufacturers delay background work to save battery. A battery widget can be 30 minutes or more behind, and calendar or countdown can change late after midnight. Clock widgets tick on their own. Glassy Widgets never asks for a battery exemption; Widget performance shows the current setting and links to it.</string>
+    <string name="faq_backup_q">How do I back up and restore?</string>
+    <string name="faq_backup_a">In Backup &amp; restore, pick what to include and create a backup file somewhere you can reach later. To restore, choose that file, check the summary and confirm. Restoring adds to what you have without deleting it, and preferences change only if you tick the box. Add restored widgets to your home screen again. Android\'s automatic cloud backup does not include your creations or photos.</string>
+
+    <string name="privacy_about_title">About this information</string>
+    <string name="privacy_about_body">This describes how this version of the app behaves. It is not a published privacy policy: Glassy Widgets does not have one yet.</string>
+    <string name="privacy_network_title">Weather and the internet</string>
+    <string name="privacy_network_body">Glassy Widgets’s own features go online only for weather; ads and Firebase are described below. City names you search for are sent to Open-Meteo to find places. Coordinates of the chosen city or of your location, rounded to about 1 km, are sent to get forecasts, including automatic refreshes for weather widgets. As with any internet request, Open-Meteo also receives your IP address. Location permission is approximate, optional and used only when you tap Use my location; searching for a city needs none. Glassy Widgets has no account, advertising or analytics code. Links you tap open in your browser.</string>
+    <string name="privacy_ads_title">Ads, analytics and crash reports</string>
+    <string name="privacy_ads_body">Glassy Widgets shows ads with Google AdMob. Google may use your advertising ID, IP address and device information to deliver and measure them. Google Firebase Analytics records how the app is used, Crashlytics sends crash reports, and Remote Config downloads the ad settings. Your designs, photos, notes, music details and weather places are not sent to these services. You can reset or delete the advertising ID in Android’s settings.</string>
+    <string name="privacy_music_title">Music access</string>
+    <string name="privacy_music_body">Android requires notification access before an app can see what is playing. That access is broad. Glassy Widgets uses it for media sessions only: the player, title, artist, playback state and artwork, to draw music widgets and send play, pause and skip. It processes no notification content, keeps no listening history and sends nothing about your media anywhere. On Android 12 and later it also tells Android to deliver it no notifications; on older versions Android still notifies the service, which ignores it. Your design stores only the player you chose.</string>
+    <string name="privacy_device_title">Kept on your device</string>
+    <string name="privacy_device_body">Designs and drafts, including notes, countdown titles, weather places and chosen apps; copies of the photos you pick; favourites and preferences; links to your home screen widgets; and cached forecasts. They are in Glassy Widgets\'s private app storage, without extra encryption by Glassy Widgets. The app shortcuts picker reads the list of apps that can be opened. Your launcher receives each widget\'s picture, including any photo or note shown on it.</string>
+    <string name="privacy_export_title">Backup files you create</string>
+    <string name="privacy_export_body">Exported backup files are not encrypted or signed. They can contain personal photos, notes, saved weather locations and the names of chosen apps and players. Anyone who has the file can read it. If you save it to a cloud folder, that service receives it.</string>
+    <string name="privacy_android_title">Android backup and device transfer</string>
+    <string name="privacy_android_body">On Android 12 and later, Android\'s cloud backup leaves out designs, drafts and photos but can include favourites and preferences. A direct device-to-device transfer includes designs and photos, with their weather locations, but not widget links. On Android 11 and earlier, designs and photos are left out of both. Cached forecasts are never included. Cloud copies made by earlier test builds may remain until Android replaces them.</string>
+    <string name="privacy_control_title">Your controls</string>
+    <string name="privacy_control_body">Turn location off in Android\'s app settings and music access in Android\'s notification access settings; Permissions links to both. Turning access off does not delete saved places or designs. Delete designs and drafts in My Studio; a photo is removed once no design uses it. Remove favourites in Saved. To erase everything, including cached forecasts, clear Glassy Widgets\'s storage in Android settings or uninstall it. Neither deletes backup files you exported or copies held by other services.</string>
+
+    <string name="about_version">Version %1$s (build %2$s)</string>
+    <string name="about_build_debug">Debug build · Android %1$s or later · target SDK %2$d</string>
+    <string name="about_build_release">Release build · Android %1$s or later · target SDK %2$d</string>
+    <string name="about_no_contact">There is no support contact, website or store page yet.</string>
+    <string name="about_credits">Weather data</string>
+    <string name="about_credits_body">Weather data by Open-Meteo.com, licensed under CC BY 4.0. Place search uses data from GeoNames.</string>
+    <string name="about_open_meteo">Visit Open-Meteo.com</string>
+    <string name="about_geonames">Visit GeoNames.org</string>
+    <string name="about_cc_by">Read the CC BY 4.0 licence</string>
+    <string name="about_link_failed">No app could open %1$s</string>
+    <string name="about_licences">Open-source software</string>
+    <string name="about_licences_body">Glassy Widgets includes the software below, and the Google Mobile Ads, Google Play services and Firebase SDKs, which are under Google’s own terms. Select a licence to read it.</string>
+    <string name="about_apache_title">Apache License 2.0</string>
+    <string name="about_apache_libraries">AndroidX, including Jetpack Compose, Material 3, Navigation 3, Lifecycle, Activity, Core, Splash Screen and DataStore (The Android Open Source Project). Kotlin standard library, coroutines, serialization and annotations (JetBrains). Dagger and Hilt, Guava ListenableFuture and JSR 305 annotations (Google and the FindBugs project). Okio (Square). javax.inject, Jakarta Inject and JSpecify annotations (their authors).</string>
+    <string name="about_bsd_title">BSD 3-Clause License</string>
+    <string name="about_bsd_libraries">Protocol Buffers (Google), bundled with AndroidX DataStore.</string>
+</resources>

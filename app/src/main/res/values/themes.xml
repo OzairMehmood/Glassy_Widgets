@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <!-- Window theme shown before Compose draws. Matches GlassyTheme light background
-         (Pearl White) to avoid a colour flash at launch. -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Window theme shown before Compose draws. Dark background in every mode: Aurora Crystal is dark-first. -->
     <style name="Theme.Glassy" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@color/glassy_window_background</item>
+    </style>
+
+    <!-- Launch theme (AndroidX SplashScreen); swaps to Theme.Glassy once the app draws. -->
+    <style name="Theme.Glassy.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/glassy_window_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <!-- Light system bar icons: the splash is always dark, whatever the device appearance. -->
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+        <item name="postSplashScreenTheme">@style/Theme.Glassy</item>
     </style>
 </resources>

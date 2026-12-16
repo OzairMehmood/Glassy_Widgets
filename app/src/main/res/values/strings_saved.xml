@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="saved_eyebrow">YOUR PERSONAL COLLECTION</string>
+    <string name="saved_title">Saved widgets.</string>
+    <string name="saved_subtitle">All the designs you love, beautifully together.</string>
+    <string name="saved_summary_label">Your favourites</string>
+    <string name="saved_summary_tagline">Keep what inspires you.</string>
+    <plurals name="saved_summary_cd">
+        <item quantity="one">%d favourite widget</item>
+        <item quantity="other">%d favourite widgets</item>
+    </plurals>
+    <string name="saved_search_hint">Search your favourites</string>
+    <string name="saved_search_cd">Search your favourites</string>
+    <string name="saved_sort_recent">Recently saved</string>
+    <string name="saved_sort_oldest">Oldest saved</string>
+    <string name="saved_sort_name_asc">Name A–Z</string>
+    <string name="saved_sort_name_desc">Name Z–A</string>
+    <string name="saved_sort_label">Sort: %1$s</string>
+    <string name="saved_sort_cd">Sort favourites, currently %1$s</string>
+    <string name="saved_card_note">Can\'t be added to the home screen yet</string>
+    <string name="saved_removed">Removed from favourites</string>
+    <string name="saved_undo">Undo</string>
+    <string name="saved_error_load">We couldn\'t load your favourites.</string>
+    <string name="saved_retry">Retry</string>
+    <string name="saved_error_update">We couldn\'t update your favourites. Please try again.</string>
+    <string name="saved_empty_title">Nothing saved yet.</string>
+    <string name="saved_empty_message">Save the designs you love and find them here anytime.</string>
+    <string name="saved_empty_cta">Explore widgets</string>
+    <string name="saved_nomatch_title">No matching widgets.</string>
+    <string name="saved_nomatch_message">Try a different search or clear your filters.</string>
+    <string name="saved_nomatch_clear">Clear filters</string>
+</resources>

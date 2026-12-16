@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_eyebrow">YOUR DATA, YOUR CONTROL</string>
+    <string name="backup_title">Keep it yours.</string>
+    <string name="backup_subtitle">Save your creativity. Restore it whenever you need.</string>
+
+    <string name="backup_privacy">Before you share a file</string>
+    <string name="backup_privacy_body">A backup can contain your personal photos, note text, chosen apps and players, and saved weather locations. It is not encrypted: anyone who has the file can read it. It never includes song information, weather forecasts, permissions or widgets placed on your home screen.</string>
+    <string name="backup_auto_body">Android\'s automatic cloud backup covers only favourites and preferences, not your creations or photos. Use this screen to keep those.</string>
+
+    <string name="backup_section">Backup</string>
+    <string name="backup_creations">Saved creations (%1$d)</string>
+    <string name="backup_drafts">Drafts (%1$d)</string>
+    <string name="backup_favourites">Favourite templates (%1$d)</string>
+    <string name="backup_photos">Widget photos, including Fusion (%1$d)</string>
+    <string name="backup_preferences">App preferences (theme, accent, animations)</string>
+    <string name="backup_photos_note">Photos travel with the creations and drafts you select.</string>
+    <string name="backup_photos_omitted">Selected designs that use a photo: %1$d. Without Widget photos they will restore with the photo missing on another device.</string>
+    <string name="backup_nothing">There is nothing to back up in this selection.</string>
+    <string name="backup_create">Create backup</string>
+    <string name="backup_creating">Saving file %1$d of %2$d</string>
+    <string name="backup_preparing">Preparing your backup…</string>
+    <string name="backup_loading">Reading your library…</string>
+    <string name="backup_load_failed">Your saved data couldn\'t be read.</string>
+    <string name="backup_retry">Try again</string>
+    <string name="backup_last">Last successful backup: %1$s</string>
+    <string name="backup_never">No backup has been created on this installation.</string>
+    <string name="backup_counts">Creations: %1$d · Drafts: %2$d · Favourites: %3$d · Photos: %4$d</string>
+    <string name="backup_counts_preferences">Includes app preferences.</string>
+    <string name="backup_done">Backup saved.</string>
+    <string name="backup_missing_export">Referenced photos not found on this device, so not included: %1$d</string>
+
+    <string name="backup_restore_section">Restore</string>
+    <string name="backup_restore_body">Restoring adds to what you have. Nothing you made is replaced or deleted.</string>
+    <string name="backup_choose">Choose backup file</string>
+    <string name="backup_checking">Checking the file…</string>
+    <string name="backup_restoring">Restoring…</string>
+    <string name="backup_confirm_title">Restore this backup?</string>
+    <string name="backup_confirm_created">Created %1$s</string>
+    <string name="backup_confirm_already">Already on this device, will be skipped: %1$d</string>
+    <string name="backup_confirm_copies">Different from the ones here, will be added as copies marked (restored): %1$d</string>
+    <string name="backup_confirm_missing">Photos used by these designs but not in the file or on this device: %1$d</string>
+    <string name="backup_confirm_preferences">Also replace my app preferences with the saved ones</string>
+    <string name="backup_confirm_home">Home screen widgets are not restored. Add restored designs to your home screen again.</string>
+    <string name="backup_restore_button">Restore</string>
+    <string name="backup_cancel">Cancel</string>
+    <string name="backup_restored">Restore finished.</string>
+    <string name="backup_restored_skipped">Already here and skipped: %1$d</string>
+    <string name="backup_restored_preferences">Your app preferences were replaced.</string>
+
+    <string name="backup_error_not_backup">This file is not a Glassy Widgets backup.</string>
+    <string name="backup_error_corrupt">This backup is damaged or incomplete. Nothing was changed.</string>
+    <string name="backup_error_unsafe">This file contains unexpected content and was rejected. Nothing was changed.</string>
+    <string name="backup_error_newer">This backup was made by a newer version of Glassy Widgets. Update the app to restore it.</string>
+    <string name="backup_error_large">The backup is larger than Glassy Widgets can safely handle.</string>
+    <string name="backup_error_space">There isn\'t enough free storage.</string>
+    <string name="backup_error_read">The file couldn\'t be read.</string>
+    <string name="backup_error_write">The backup couldn\'t be saved. No usable file was created.</string>
+    <string name="backup_error_local">Your saved data couldn\'t be read. Nothing was changed.</string>
+    <string name="backup_error_rolled_back">The restore failed and was undone.</string>
+</resources>

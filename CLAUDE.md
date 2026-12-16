@@ -1,6 +1,6 @@
 # CLAUDE.md — Master Project Instructions
 
-> This is the master instruction file for **Glassy — Widgets & Themes**. Every Claude Code session must read this file first. It holds permanent rules only; changing project state lives in `ai doc/memory.md`, `ai doc/audit.md`, `ai doc/session log.md`, and `ai doc/session starter.md`.
+> This is the master instruction file for **Glassy Widgets: Widget & Icons**. Every Claude Code session must read this file first. It holds permanent rules only; changing project state lives in `ai doc/memory.md`, `ai doc/audit.md`, `ai doc/session log.md`, and `ai doc/session starter.md`.
 
 ---
 
@@ -8,14 +8,14 @@
 
 | Field | Value |
 |---|---|
-| Project name | Glassy — Widgets & Themes |
+| Project name | Glassy Widgets: Widget & Icons |
 | Tagline | Your screen. Your style. |
 | Platform | Android-first |
 | Product category | Personalization and home screen widgets |
 | Project status | See `ai doc/memory.md` §16 (Phase 01 architecture foundation complete as of 2026-12-14) |
 | Project root | `D:\Muhammad_Faizyaab\Glassy_Widgets\Code` |
-| Application name | Glassy Widgets |
-| Namespace / applicationId | `com.glassy.widgets` — approved and permanent once published (ADR-004). Never change without explicit approval. |
+| Application name | Glassy Widgets: Widget & Icons |
+| Namespace / applicationId | `com.lumina.glasswidgets.app` — approved and permanent once published (ADR-004). Never change without explicit approval. |
 
 ---
 
@@ -95,7 +95,7 @@ Use the startup response format defined in `ai doc/session starter.md`.
 
 ## 5a. Architecture Rules (approved — ADR-015, ADR-011, ADR-007, ADR-008)
 
-- **Single Gradle module `:app`.** All code lives under `app/src/main/kotlin/com/glassy/widgets/`, organised by layer packages: `core.common`, `core.model`, `core.designsystem`, `domain`, `data`, `feature.<name>`, `widget.engine`, plus root/`di`/`ui` for app wiring. Do not create new root-level Gradle modules without approval.
+- **Single Gradle module `:app`.** All code lives under `app/src/main/kotlin/com/lumina/glasswidgets/app/`, organised by layer packages: `core.common`, `core.model`, `core.designsystem`, `domain`, `data`, `feature.<name>`, `widget.engine`, plus root/`di`/`ui` for app wiring. Do not create new root-level Gradle modules without approval.
 - **Package boundaries** (not compiler-enforced — check every change):
   - No `android.*`, `androidx.*`, Compose, or Hilt imports in `core.model`, `core.common`, `domain`, `widget.engine` (only `javax.inject` and `kotlinx.coroutines`).
   - No `domain` → `data`; no `core` → `domain`/`data`/`feature`; no feature → feature; no ViewModels or Compose UI in `widget.engine`.

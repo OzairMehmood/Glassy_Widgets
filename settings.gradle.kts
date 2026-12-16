@@ -24,6 +24,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "GlassyWidgets"
 
-// Single-module app: all layers live as packages under com.glassy.widgets
+// Single-module app: all layers live as packages under com.lumina.glasswidgets.app
 // inside :app (decision ADR-015, docs/PROJECT_STRUCTURE.md).
 include(":app")

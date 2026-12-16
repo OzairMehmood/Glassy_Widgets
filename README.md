@@ -1,10 +1,10 @@
-# Glassy — Widgets & Themes
+# Glassy Widgets: Widget & Icons
 
 *Your screen. Your style.*
 
 A premium Android personalisation app for liquid-glass home screen widgets, wallpapers, themes, and matching icon packs.
 
-> **Status (2026-12-15):** Phase 01 — architecture foundation complete and verified (single `:app` module, layered packages). The only screen is a temporary technical smoke-test screen; the app has not yet been run on a device or emulator. **No product features are implemented yet.**
+> **Status (2026-12-16):** the planned screens, 110 built-in widget templates, AdMob ads and Firebase are implemented. Debug build, unit tests and lint pass. Device testing is partial and the app is not release-ready (see [audit.md](ai%20doc/audit.md)).
 
 ## Prerequisites
 
@@ -30,6 +30,10 @@ gradlew.bat :app:assembleDebug        :: debug APK → app\build\outputs\apk\deb
 gradlew.bat :app:assembleRelease      :: unsigned R8 release APK (no signing configured)
 ```
 
+## Ads and Firebase
+
+`app/google-services.json` is not in the repository: add your own to enable Firebase. Without it the app builds and shows Google test ads. Put the real AdMob app ID in `gradle.properties` as `ADMOB_APP_ID`; [docs/ads_config.json](docs/ads_config.json) is the value of the Remote Config parameter `ads_config_json`.
+
 ## Test and Lint (Windows)
 
 ```bat
@@ -42,20 +46,21 @@ On macOS/Linux use `./gradlew` with the same tasks.
 
 ## Project Structure
 
-One Gradle module (`:app`). All code lives under the package `com.glassy.widgets`, organised by layer:
+One Gradle module (`:app`). All code lives under the package `com.lumina.glasswidgets.app`, organised by layer:
 
 | Package | Purpose |
 |---|---|
-| `com.glassy.widgets` (root), `.di`, `.ui` | Application, single Activity, app-level ViewModel, Navigation 3 host, app-wide DI |
+| `com.lumina.glasswidgets.app` (root), `.di`, `.ui` | Application, single Activity, app-level ViewModel, Navigation 3 host, app-wide DI |
 | `.core.common` | Dispatcher qualifiers, typed errors |
 | `.core.model` | Shared models: widget categories, sizes, glass materials, IDs, theme mode |
 | `.core.designsystem` | Design tokens and Light / Dark / AMOLED themes |
 | `.domain` | Repository contracts and business rules |
 | `.data` | Repository implementations and DI bindings |
-| `.feature.home` | Home feature (currently a smoke-test screen) |
-| `.widget.engine` | Widget template / configuration contracts and validation |
+| `.core.ads` | AdMob and Remote Config ad switches |
+| `.feature.*` | Screens: splash, onboarding, home, explore, categories, create, saved, mystudio, settings |
+| `.widget.*` | Widget engine, renderer, provider, configuration and scheduling |
 
-In Android Studio, open the **Android** project view and expand `app › kotlin+java › com.glassy.widgets`.
+In Android Studio, open the **Android** project view and expand `app › kotlin+java › com.lumina.glasswidgets.app`.
 
 ## Documentation
 
@@ -67,4 +72,4 @@ In Android Studio, open the **Android** project view and expand `app › kotlin+
 | [docs/DECISIONS.md](docs/DECISIONS.md) | Architecture decision records |
 | [CLAUDE.md](CLAUDE.md) | Project rules for development sessions |
 | [memory.md](ai%20doc/memory.md) · [audit.md](ai%20doc/audit.md) | Project knowledge base · issue and risk register |
-| [session log.md](session%20log.md) · [session starter.md](session%20starter.md) | Session history · startup and handoff guide |
+| [session log.md](ai%20doc/session%20log.md) · [session starter.md](ai%20doc/session%20starter.md) | Session history · startup and handoff guide |
