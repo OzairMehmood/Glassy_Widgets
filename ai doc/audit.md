@@ -44,9 +44,9 @@ Directory contained an unmodified Android Studio Compose template (`com.ozair.gl
 |---|---|---|
 | Critical issues | 0 | — |
 | High-priority issues | 0 | — |
-| Medium-priority issues | 3 open | AUD-010, AUD-014, AUD-020 |
+| Medium-priority issues | 2 open | AUD-010, AUD-014 |
 | Low-priority issues | 6 open | AUD-008, AUD-011, AUD-012, AUD-015, AUD-017, AUD-019 |
-| Resolved issues | 11 | AUD-001 – AUD-007, AUD-009, AUD-013, AUD-016, AUD-018 |
+| Resolved issues | 12 | AUD-001 – AUD-007, AUD-009, AUD-013, AUD-016, AUD-018, AUD-020 |
 | Pending verification | 1 | AUD-014 (release runtime) |
 | Technical and release risks | — | RISK-001 – RISK-027 |
 
@@ -358,7 +358,7 @@ Unchanged in SESSION-002; mitigation planning documented in docs/ARCHITECTURE.md
 ### AUD-020 - Firebase config file and the public repository
 - **Category:** Security / Deployment
 - **Severity:** Medium
-- **Status:** Open (user decision)
+- **Status:** Resolved (2026-12-16, user decision: never commit it; listed in `.gitignore`)
 - **Affected file or module:** `app/google-services.json`
 - **Description:** The repository is public and the file holds the Firebase API key and project identifiers. Google treats this key as an identifier rather than a password, and it ships inside every APK, but publishing it cannot be taken back. It was left out of the commit.
 - **Recommended solution:** Restrict the key in Google Cloud console (Android apps: package and signing certificate), then decide whether to commit the file. A clone without it builds and shows test ads, without Firebase.

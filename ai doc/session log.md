@@ -723,3 +723,10 @@ Release blockers: see audit "Release blockers".
 - Verified before committing: `assembleDebug`, `testDebugUnitTest` (314 tests, 0 failures), `lintDebug` (0 errors, 57 warnings), `compileDebugAndroidTestKotlin`; package boundary greps clean; no real ad IDs or keys in the committed files.
 - Left out of the commit: `app/google-services.json` (public repository, AUD-020) and local `.idea` files.
 
+
+## 2026-12-16 — Firebase config file kept out of Git
+
+- User decision: `app/google-services.json` is not to be pushed. Added it to `.gitignore`; AUD-020 resolved.
+- Also given: the full `ads_config_json` value (52 switches, 5 Google test unit IDs); no code change.
+- Checked: the file has no Git history and is not tracked. Not committed.
+- Later, at the user's request: these changes were committed and pushed to `origin main`.

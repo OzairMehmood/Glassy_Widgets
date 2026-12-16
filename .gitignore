@@ -8,6 +8,7 @@ local.properties
 *.keystore
 *.jks
 secrets.properties
+google-services.json
 
 # IDE
 *.iml

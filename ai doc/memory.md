@@ -349,7 +349,7 @@ See `audit.md` for details.
 - AUD-010 — Instrumented tests mostly not run (Medium)
 - AUD-011 — Colour roles not contrast-audited (Low)
 - AUD-012 — Default launcher icon (Low)
-- AUD-020 — Firebase config file and the public repository (Medium, user decision)
+- AUD-020 — Resolved: `app/google-services.json` is never committed (user decision, 2026-12-16)
 - AUD-014 — Release build not verified at runtime (Medium, Pending Verification)
 - AUD-015 — Package boundaries not compiler-enforced (Low, accepted by ADR-015)
 - RISK-001 – RISK-027 — feasibility and release risks; release blockers are at the end of `audit.md`

@@ -112,13 +112,13 @@ grep -rn "^import com.lumina.glasswidgets.app.feature" app/src/main/kotlin/com/l
 
 **Pending tasks**
 1. User: test the latest build on the phone; send logcat for any crash (crashes reported in SESSION-026 without a trace are still open).
-2. User: decide whether `app/google-services.json` goes into the public repository (AUD-020); it is not committed.
-3. Before release: real AdMob app ID and unit IDs, UMP consent form, published privacy policy, Play declarations.
-4. Before release: resolve Open-Meteo's non-commercial terms (RISK-019), dependency licence audit, release signing, launcher icon.
-5. Not yet seen on screen: `AD` tags on Start design and Glass Studio, the new splash title, the offline "ad not available" message.
+2. Before release: real AdMob app ID and unit IDs, UMP consent form, published privacy policy, Play declarations.
+3. Before release: resolve Open-Meteo's non-commercial terms (RISK-019), dependency licence audit, release signing, launcher icon.
+4. Not yet seen on screen: `AD` tags on Start design and Glass Studio, the new splash title, the offline "ad not available" message.
 
 **Working rules learned**
 - Reply to the user in Roman Urdu.
+- Never commit `app/google-services.json` (user decision; the repository is public).
 - Ask before installing on, or running commands against, the user's phone.
 - `adb logcat` hangs with `-d` while a wireless phone is attached: pass `-s <serial>`.
 - If `:app:kspDebugKotlin` reports "snapshots differs", delete `app/build/kspCaches`.
